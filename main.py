@@ -10,6 +10,7 @@ It lands the Monday feeling at once (the weekend's freedom wearing off,
 the grind pulling you back in), it is fresh rather than the first obvious
 word anyone reaches for, and it carries a wry, self-deprecating warmth.
 It needs no explanation and nothing around it.
+Monday is the relapse itself: the week begins by pulling you back to the very habit you swore off on Sunday night.
 
 Deterministic: no input, no randomness, no network, no clock. The same
 bytes come out on every run.
